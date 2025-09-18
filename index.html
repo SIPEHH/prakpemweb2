@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>Js DOM </title>
+</head>
+<body style="color: aliceblue;" onload="console.log('work')">
+    <h1>Ini judul</h1>
+    <h2 id="subjudul">ini sub</h2>
+    <button id="btn" style="color:blue ;">
+        mulai
+    </button>
+    <div style="text-align: center;"><button> ini button kedua</button></div>
+    
+    <script>console.log("internal javascript");
+
+        const title = document.title;
+        document.title = "SALAH BLOG";  
+        const judul = document.createElement("h1");
+        judul.innerText = "ini judul pt 2";
+        document.body.prepend(judul);
+        document.body.style.background = "red";
+        document.body.append ("SLOT GACOR >.<");
+        const subjudul = document.getElementById("subjudul");
+        subjudul.style.color = "black"
+        const btn = document.getElementById("btn");
+        btn.onclick = () => {
+            console.log("tombol dipencet");
+            subjudul.style.color = "white";
+            judul.innerText="Makin gacor";
+        }
+        
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>
