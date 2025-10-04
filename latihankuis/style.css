@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #1A1A1A;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.a {
+  padding: 60px 60px 100px;
+  position: relative;
+}
+
+.atas {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.judul h1 {
+  margin: 0 0 10px;
+  font-size: 2.3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #5F30F8, #FC8867);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.judul p {
+  color: #bbb;
+  max-width: 500px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.tombol {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  background: #2D272A;
+  border: none;
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-btn:hover {
+  background: rgba(43, 39, 41, 0.7);
+}
+
+.nav-btn:active {
+  transform: scale(0.9);
+}
+
+.carousel-track-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 22px;
+  transition: transform 0.5s ease;
+}
+
+.card {
+  background: rgba(33, 33, 33, 0.6);
+  border-radius: 14px;
+  padding: 22px 18px;
+  text-align: center;
+  min-width: 270px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card p {
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.stars {
+  margin-bottom: 10px;
+}
+
+.star {
+  font-size: 18px;
+  margin-right: 3px;
+}
+
+.star.full, .star.half {
+  color: #FCDD5F;
+}
+
+.star.empty {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+
+.card h3 {
+  margin: 8px 0 2px;
+  font-weight: 600;
+}
+
+.card .job {
+  color: #aaa;
+  font-size: 0.85rem;
+}
+
+.radial-bg {
+  position: absolute;
+  bottom: -80px;
+  right: -80px;
+  width: 600px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(95,48,248,0.4), rgba(252,136,103,0.2));
+  filter: blur(100px);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+@media (max-width: 720px) {
+  .top-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .right-buttons {
+    align-self: flex-end;
+  }
+  .card {
+    min-width: 230px;
+    padding: 18px 14px;
+  }
+}

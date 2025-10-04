@@ -1,0 +1,13 @@
+.card {
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.6);
+    border-radius: 10px;
+    background-color:bisque;
+    opacity:90%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: radial-gradient(#a1c2ff, #fad0c4);
+}

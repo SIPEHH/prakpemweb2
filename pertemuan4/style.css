@@ -1,0 +1,52 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'source sans 3';
+}
+header {
+    background-color: #59316b;
+}
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    
+}
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+.donate-btn {
+    background: #ffbf00;
+    text-decoration: none;
+    color: #111;
+    padding: 8px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.cta-btn {
+    border: 1px solid white;
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+.btn-btn{
+    text-decoration: none;
+    padding: 4px;
+    background: #59316b;
+    color: white    ;
+}
